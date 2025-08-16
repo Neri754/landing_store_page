@@ -1,0 +1,34 @@
+Design Choices Made
+	1.	Color Scheme
+	•	Chose a black and gold palette (#1a1a1a and #f8c102) to give the clothing store a modern, premium, and stylish look.
+	•	Neutral white and gray backgrounds are used in sections for readability and contrast.
+	2.	Typography
+	•	Used Poppins (Google Font) for a clean, professional, and fashion-oriented aesthetic.
+	•	Bold weights highlight key headings (like “Shop Now” and “Latest Arrivals”).
+	3.	Layout & Structure
+	•	Flexbox for header navigation and alignment.
+	•	CSS Grid for product cards, making it easy to scale from 4 → 2 → 1 columns across desktop, tablet, and mobile.
+	•	Sticky header so navigation is always accessible.
+	4.	Hero Section
+	•	Large background fashion image with dark overlay ensures text remains readable while giving a strong first impression.
+	•	Includes a bold call-to-action button (“Shop Now”) to drive user engagement.
+	5.	Product Section
+	•	Product cards styled with rounded corners, shadows, and hover effects to create interactivity and a premium look.
+	•	Clothing images (shirts, jackets, dresses, boots) chosen to match a fashion store theme.
+	6.	About Section
+	•	Simple, centered layout with max-width text for readability.
+	•	Highlights brand story to connect emotionally with customers.
+	7.	Contact Section
+	•	Clean contact form with inputs styled consistently for a professional feel.
+	•	Light background (#f4f4f4) creates visual separation from other sections.
+	8.	Footer
+	•	Dark footer with gold accents for consistency.
+	•	Added social media icons (Facebook, Instagram, Twitter, TikTok) with hover scaling effects to make the store feel connected and modern.
+	9.	Responsiveness
+	•	Media queries ensure smooth adaptation for different screen sizes.
+	•	Large text scales down on smaller screens to maintain readability.
+	•	Grid adjusts from desktop (4 items) to tablet (2 items) to mobile (1 item).
+
+⸻
+
+⚡ This ensures the landing page looks professional, mobile-friendly, and engaging while keeping the fashion brand identity strong.
